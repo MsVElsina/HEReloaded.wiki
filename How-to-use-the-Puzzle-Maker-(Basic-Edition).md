@@ -12,6 +12,7 @@ Trigger Interaction "Unlock" -> Horror Event -> Environment ->Actor Interactions
 Repeat this for a second “Put Trigger”
 
 ![](https://i.gyazo.com/8de7ea58350f8e9c000c0a3cbf08a70f.png)
+
 In the puzzle maker we'll say that it unlocks when 2 Put triggers become unlocked.
 
 Set “Unlock After Times” to 2
