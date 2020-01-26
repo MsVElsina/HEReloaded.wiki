@@ -1,4 +1,4 @@
-How to use Puzzle maker (Basic Edition)
+# How to use Puzzle maker (Basic Edition)
 
 
 ![Pic1](https://i.gyazo.com/299fc56c0fa4bb870087e3439ce03d78.png)
